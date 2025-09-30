@@ -12,4 +12,13 @@ public class TimesheetMapper {
                 .workDate(timesheet.getWorkDate())
                 .build();
     }
+
+    public static TimesheetDTO toTimeSheetDTO(Timesheet timesheet) {
+        return TimesheetDTO.builder()
+                .projectId(timesheet.getProjectId())
+                .workerId(timesheet.getWorkerId())
+                .hours(timesheet.getHours())
+                .workDate(timesheet.getWorkDate())
+                .build();
+    }
 }

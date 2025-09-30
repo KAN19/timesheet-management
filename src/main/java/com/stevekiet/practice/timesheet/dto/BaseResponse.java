@@ -23,7 +23,7 @@ public class BaseResponse<T> {
         return new BaseResponse<>(data, message, null, true);
     }
 
-    public static <T> BaseResponse<T> error(String message, String errorCode, boolean success) {
+    public static <T> BaseResponse<T> error(String message, String errorCode) {
         return new BaseResponse<>(null, message, errorCode, false);
     }
 }
